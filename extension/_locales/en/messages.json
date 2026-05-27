@@ -1,0 +1,168 @@
+{
+  "extName": { "message": "Video Context" },
+  "extDesc": {
+    "message": "YouTube video summary and related articles from captions"
+  },
+  "findContext": { "message": "Find context" },
+  "phaseTranscript": { "message": "Captions…" },
+  "phaseTranscriptPanel": { "message": "YouTube transcript panel…" },
+  "phaseAnalyze": { "message": "Analyzing…" },
+  "phaseAnalyzeAi": { "message": "AI analysis…" },
+  "phaseAnalyzeManual": { "message": "Analyzing your description…" },
+  "manualToggle": { "message": "No captions? Describe the topic" },
+  "historyHeading": { "message": "Recent lookups (last 20)" },
+  "clearHistory": { "message": "Clear history" },
+  "historyCacheMiss": {
+    "message": "Saved result expired. Open the video and tap Find context again."
+  },
+  "phaseSearch": { "message": "Searching sources…" },
+  "noCaptions": { "message": "Captions unavailable" },
+  "noCaptionsHint": {
+    "message": "Turn on captions (CC), reload the page (F5), or describe the topic manually below."
+  },
+  "summaryDisclaimer": { "message": "from captions" },
+  "filterAll": { "message": "All" },
+  "sourceCardNoPreview": {
+    "message": "No preview loaded — open the link."
+  },
+  "excerptMore": { "message": "More" },
+  "excerptLess": { "message": "Less" },
+  "sourceWikipedia": { "message": "Wikipedia" },
+  "sourceWeb": { "message": "Web" },
+  "sourceDuckDuckGo": { "message": "DuckDuckGo" },
+  "sourceSerpApi": { "message": "SerpAPI" },
+  "sourceWikidata": { "message": "Wikidata" },
+  "sourceArchive": { "message": "Internet Archive" },
+  "sourceOpenAlex": { "message": "OpenAlex" },
+  "sourceScholar": { "message": "Semantic Scholar" },
+  "sourceYoutube": { "message": "YouTube" },
+  "openVideoPrompt": { "message": "Open a YouTube video" },
+  "manualTopicLabel": { "message": "What is the video about?" },
+  "manualTopicPlaceholder": { "message": "Briefly describe the topic" },
+  "copyMarkdown": { "message": "Copy markdown" },
+  "refresh": { "message": "Refresh" },
+  "cached": { "message": "From cache" },
+  "topics": { "message": "Topics" },
+  "sources": { "message": "Sources" },
+  "summary": { "message": "Summary" },
+  "settings": { "message": "Settings" },
+  "cancel": { "message": "Cancel" },
+  "errGeneric": { "message": "Error" },
+  "aiBadge": { "message": "AI" },
+  "optPageTitle": { "message": "Video Context — settings" },
+  "optHeading": { "message": "Video Context — settings" },
+  "optSectionGeneral": { "message": "General" },
+  "optUiLang": { "message": "UI language" },
+  "optLangRu": { "message": "Russian" },
+  "optLangEn": { "message": "English" },
+  "optSearchLang": { "message": "Captions/search language" },
+  "optLangAuto": { "message": "Auto" },
+  "optTranscriptLimit": {
+    "message": "Transcript character limit"
+  },
+  "optMaxSources": { "message": "Maximum cards in popup" },
+  "optSectionSources": { "message": "Sources" },
+  "optSourcesHint": {
+    "message": "Without API keys you can use Wikipedia, DuckDuckGo, Wikidata, Internet Archive, OpenAlex and Semantic Scholar."
+  },
+  "optDescWikipedia": {
+    "message": "Encyclopedic articles related to video topics."
+  },
+  "optDescWikidata": {
+    "message": "Entities, descriptions and outbound links."
+  },
+  "optDescDuckDuckGo": {
+    "message": "Web URLs via DuckDuckGo Instant Answer (limited, no HTML scraping)."
+  },
+  "optDescArchive": {
+    "message": "Archived materials and full-text snippets where available."
+  },
+  "optDescOpenAlex": {
+    "message": "Scientific publications and abstracts."
+  },
+  "optDescScholar": {
+    "message": "Papers and preprints from Semantic Scholar."
+  },
+  "optGoogleCseLabel": {
+    "message": "Google Programmable Search (Custom Search)"
+  },
+  "optGoogleCseApiKey": { "message": "Google CSE API key" },
+  "optGoogleCseCx": { "message": "Google CSE CX" },
+  "optSerpApiKey": { "message": "SerpAPI key" },
+  "optSectionRank": { "message": "Ranking" },
+  "optEncyclopediaOnly": {
+    "message": "Boost encyclopedic sources (Wikipedia + Wikidata)"
+  },
+  "optDomainWhitelist": {
+    "message": "Domain whitelist (comma-separated)"
+  },
+  "optDomainWhitelistPh": {
+    "message": "e.g. bbc.com, britannica.com"
+  },
+  "optDomainBlacklist": {
+    "message": "Domain blacklist (comma-separated)"
+  },
+  "optSectionLlm": { "message": "AI analysis (optional)" },
+  "optLlmHint": {
+    "message": "With an API key the extension sends an OpenAI-compatible POST to …/v1/chat/completions and expects JSON (summary, topics, searchQueries). On failure it falls back to heuristic analysis."
+  },
+  "optOpenaiBaseUrl": {
+    "message": "API base URL (empty = api.openai.com/v1)"
+  },
+  "optOpenaiBaseUrlPh": {
+    "message": "https://api.openai.com/v1"
+  },
+  "optOpenaiApiKey": { "message": "API key" },
+  "optOpenaiModel": { "message": "Model name" },
+  "optOpenaiModelPh": { "message": "gpt-4o-mini" },
+  "optSave": { "message": "Save" },
+  "optSaved": { "message": "Saved." },
+  "themeToggle": { "message": "Toggle theme" },
+  "toastClose": { "message": "Dismiss" },
+  "copied": { "message": "Copied to clipboard" },
+  "emptyTitle": { "message": "Nothing to show yet" },
+  "emptyDesc": { "message": "Open a YouTube video, then click Find context." },
+  "optSectionAppearance": { "message": "Appearance" },
+  "optTheme": { "message": "Theme" },
+  "optThemeAuto": { "message": "Auto (system)" },
+  "optThemeLight": { "message": "Light" },
+  "optThemeDark": { "message": "Dark" },
+  "optFieldSaved": { "message": "Saved" },
+  "donationPrompt": { "message": "Support on Ko-fi" },
+  "donationDismiss": { "message": "Dismiss" },
+  "proWaitlistTitle": { "message": "Pro version coming" },
+  "proWaitlistDesc": {
+    "message": "Join the early-access list — no spam, one email when we launch."
+  },
+  "proWaitlistCta": { "message": "Notify me" },
+  "proWaitlistThanks": { "message": "Thanks, you are on the list." },
+  "analyticsTitle": { "message": "Anonymous usage stats" },
+  "analyticsPrivacyNote": {
+    "message": "Only sends: event name, extension version and browser locale. No URLs, no video IDs, no personal data."
+  },
+  "analyticsEnable": { "message": "Send anonymous usage events" },
+  "welcomeTitle": { "message": "Welcome to Video Context" },
+  "welcomeLede": {
+    "message": "Open any YouTube video and see where the claims come from."
+  },
+  "welcomeHow": { "message": "How it works" },
+  "welcomeStep1": { "message": "Open a YouTube watch page." },
+  "welcomeStep2": { "message": "Click the Video Context icon." },
+  "welcomeStep3": { "message": "Hit «Find context» — get a summary and ranked sources." },
+  "welcomeFree": { "message": "Free includes" },
+  "welcomeFreeBullets": {
+    "message": "Heuristic summary · 6 source providers · 20-item history · 24-hour cache"
+  },
+  "welcomePrivacy": { "message": "Privacy" },
+  "welcomePrivacyBody": {
+    "message": "Captions and history live in your browser. We send an anonymous «install» and «activate» ping so we know the extension works — you can opt out below."
+  },
+  "welcomeOpenSettings": { "message": "Open settings" },
+  "welcomeOptOutLabel": { "message": "Don't send anonymous install/activate pings" },
+  "welcomeDone": { "message": "Got it" },
+  "optPlausibleTitle": { "message": "Install / activate pings" },
+  "optPlausibleNote": {
+    "message": "Three anonymous events: install, activate, and (if you upgrade) convert. No URLs, no video IDs, no identifiers. Self-hosted Plausible endpoint."
+  },
+  "optPlausibleOptOut": { "message": "Don't send install/activate pings" }
+}

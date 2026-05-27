@@ -1,0 +1,160 @@
+{
+  "extName": { "message": "Контекст по видео" },
+  "extDesc": {
+    "message": "Резюме YouTube-ролика и связанные статьи по субтитрам"
+  },
+  "findContext": { "message": "Найти контекст" },
+  "phaseTranscript": { "message": "Субтитры…" },
+  "phaseTranscriptPanel": { "message": "Стенограмма YouTube…" },
+  "phaseAnalyze": { "message": "Анализ…" },
+  "phaseAnalyzeAi": { "message": "ИИ-анализ…" },
+  "phaseAnalyzeManual": { "message": "Анализ по вашему описанию…" },
+  "manualToggle": { "message": "Нет субтитров? Опишите тему" },
+  "historyHeading": { "message": "Недавние запросы (до 20)" },
+  "clearHistory": { "message": "Очистить историю" },
+  "historyCacheMiss": {
+    "message": "Сохранённый результат недоступен (кэш истёк). Откройте ролик и нажмите «Найти контекст»."
+  },
+  "phaseSearch": { "message": "Поиск источников…" },
+  "noCaptions": { "message": "Субтитры недоступны" },
+  "noCaptionsHint": {
+    "message": "Включите субтитры (CC), обновите страницу (F5) или опишите тему вручную ниже."
+  },
+  "summaryDisclaimer": { "message": "из субтитров" },
+  "filterAll": { "message": "Все" },
+  "sourceCardNoPreview": {
+    "message": "Описание не загрузилось — откройте ссылку."
+  },
+  "excerptMore": { "message": "Ещё" },
+  "excerptLess": { "message": "Свернуть" },
+  "sourceWikipedia": { "message": "Википедия" },
+  "sourceWeb": { "message": "Веб" },
+  "sourceDuckDuckGo": { "message": "DuckDuckGo" },
+  "sourceSerpApi": { "message": "SerpAPI" },
+  "sourceWikidata": { "message": "Wikidata" },
+  "sourceArchive": { "message": "Internet Archive" },
+  "sourceOpenAlex": { "message": "OpenAlex" },
+  "sourceScholar": { "message": "Semantic Scholar" },
+  "sourceYoutube": { "message": "YouTube" },
+  "openVideoPrompt": { "message": "Откройте ролик на YouTube" },
+  "manualTopicLabel": { "message": "О чём видео?" },
+  "manualTopicPlaceholder": { "message": "Кратко опишите тему" },
+  "copyMarkdown": { "message": "Копировать markdown" },
+  "refresh": { "message": "Обновить" },
+  "cached": { "message": "Из кэша" },
+  "topics": { "message": "Темы" },
+  "sources": { "message": "Источники" },
+  "summary": { "message": "Резюме" },
+  "settings": { "message": "Настройки" },
+  "cancel": { "message": "Отмена" },
+  "errGeneric": { "message": "Ошибка" },
+  "aiBadge": { "message": "AI" },
+  "optPageTitle": { "message": "Настройки — Контекст по видео" },
+  "optHeading": { "message": "Настройки — Контекст по видео" },
+  "optSectionGeneral": { "message": "Общие" },
+  "optUiLang": { "message": "Язык интерфейса" },
+  "optLangRu": { "message": "Русский" },
+  "optLangEn": { "message": "English" },
+  "optSearchLang": { "message": "Язык субтитров и поиска" },
+  "optLangAuto": { "message": "Авто" },
+  "optTranscriptLimit": { "message": "Лимит текста стенограммы (символов)" },
+  "optMaxSources": { "message": "Максимум карточек в popup" },
+  "optSectionSources": { "message": "Источники" },
+  "optSourcesHint": {
+    "message": "Без ключей доступны Wikipedia, DuckDuckGo, Wikidata, Internet Archive, OpenAlex и Semantic Scholar."
+  },
+  "optDescWikipedia": {
+    "message": "Энциклопедические статьи по темам видео."
+  },
+  "optDescWikidata": {
+    "message": "Сущности, краткие описания и ссылки."
+  },
+  "optDescDuckDuckGo": {
+    "message": "Веб-ссылки через Instant Answer без API-ключа (ограниченно)."
+  },
+  "optDescArchive": { "message": "Архивные записи и тексты документов." },
+  "optDescOpenAlex": { "message": "Научные работы и обзоры литературы." },
+  "optDescScholar": { "message": "Статьи, препринты и их аннотации." },
+  "optGoogleCseLabel": {
+    "message": "Google Programmable Search (Custom Search)"
+  },
+  "optGoogleCseApiKey": {
+    "message": "Google CSE API key"
+  },
+  "optGoogleCseCx": { "message": "Google CSE CX" },
+  "optSerpApiKey": { "message": "Ключ SerpAPI" },
+  "optSectionRank": { "message": "Ранжирование" },
+  "optEncyclopediaOnly": {
+    "message": "Усилить энциклопедии (Wikipedia и Wikidata)"
+  },
+  "optDomainWhitelist": { "message": "Белый список доменов (через запятую)" },
+  "optDomainWhitelistPh": {
+    "message": "например: bbc.com, britannica.com"
+  },
+  "optDomainBlacklist": {
+    "message": "Чёрный список доменов (через запятую)"
+  },
+  "optSectionLlm": { "message": "ИИ-анализ (по желанию)" },
+  "optLlmHint": {
+    "message": "При указании ключа отправляется OpenAI-совместимый запрос POST …/v1/chat/completions (ответ — JSON с полями summary, topics, searchQueries). При ошибке используется эвристический анализ."
+  },
+  "optOpenaiBaseUrl": {
+    "message": "Базовый URL API (пусто = api.openai.com/v1)"
+  },
+  "optOpenaiBaseUrlPh": {
+    "message": "https://api.openai.com/v1"
+  },
+  "optOpenaiApiKey": { "message": "API key" },
+  "optOpenaiModel": { "message": "Название модели" },
+  "optOpenaiModelPh": { "message": "gpt-4o-mini" },
+  "optSave": { "message": "Сохранить" },
+  "optSaved": { "message": "Сохранено." },
+  "themeToggle": { "message": "Сменить тему" },
+  "toastClose": { "message": "Закрыть" },
+  "copied": { "message": "Скопировано в буфер" },
+  "emptyTitle": { "message": "Пока нечего показывать" },
+  "emptyDesc": { "message": "Откройте видео на YouTube и нажмите «Найти контекст»." },
+  "optSectionAppearance": { "message": "Оформление" },
+  "optTheme": { "message": "Тема" },
+  "optThemeAuto": { "message": "Авто (как в системе)" },
+  "optThemeLight": { "message": "Светлая" },
+  "optThemeDark": { "message": "Тёмная" },
+  "optFieldSaved": { "message": "Сохранено" },
+  "donationPrompt": { "message": "Поддержать копилку" },
+  "donationDismiss": { "message": "Скрыть" },
+  "proWaitlistTitle": { "message": "Pro версия в работе" },
+  "proWaitlistDesc": {
+    "message": "Подписка на ранний доступ — без рассылок, одно письмо при запуске."
+  },
+  "proWaitlistCta": { "message": "Сообщить" },
+  "proWaitlistThanks": { "message": "Спасибо, добавили в список." },
+  "analyticsTitle": { "message": "Анонимная статистика" },
+  "analyticsPrivacyNote": {
+    "message": "Отправляются только: название события, версия расширения и язык интерфейса. Без URL, ID видео и каких-либо персональных данных."
+  },
+  "analyticsEnable": { "message": "Включить отправку анонимных событий" },
+  "welcomeTitle": { "message": "Добро пожаловать в «Контекст по видео»" },
+  "welcomeLede": {
+    "message": "Откройте любое видео на YouTube и увидите, откуда что взято."
+  },
+  "welcomeHow": { "message": "Как это работает" },
+  "welcomeStep1": { "message": "Откройте страницу видео на YouTube." },
+  "welcomeStep2": { "message": "Кликните иконку «Контекст по видео»." },
+  "welcomeStep3": { "message": "Нажмите «Найти контекст» — получите резюме и ранжированные источники." },
+  "welcomeFree": { "message": "В бесплатном тарифе" },
+  "welcomeFreeBullets": {
+    "message": "Эвристическое резюме · 6 источников · история на 20 запросов · кэш 24 ч"
+  },
+  "welcomePrivacy": { "message": "Приватность" },
+  "welcomePrivacyBody": {
+    "message": "Субтитры и история остаются в браузере. Мы отправляем анонимные события «install» и «activate», чтобы понимать, что расширение работает — можно отключить ниже."
+  },
+  "welcomeOpenSettings": { "message": "Открыть настройки" },
+  "welcomeOptOutLabel": { "message": "Не отправлять анонимные события install/activate" },
+  "welcomeDone": { "message": "Понятно" },
+  "optPlausibleTitle": { "message": "События install / activate" },
+  "optPlausibleNote": {
+    "message": "Три анонимных события: install, activate и (если вы перейдёте на Pro) convert. Без URL, ID видео и идентификаторов. Свой Plausible-сервер."
+  },
+  "optPlausibleOptOut": { "message": "Не отправлять события install/activate" }
+}

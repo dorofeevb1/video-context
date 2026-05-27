@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d4ed8"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="26" fill="url(#g)"/>
+  <!-- Play triangle, pixel-aligned -->
+  <path d="M52 40 L52 88 L92 64 Z" fill="#ffffff"/>
+  <!-- Search dot accent: small circle at bottom right -->
+  <circle cx="96" cy="96" r="14" fill="#ffffff" opacity="0.95"/>
+  <circle cx="96" cy="96" r="6" fill="url(#g)"/>
+</svg>

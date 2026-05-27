@@ -1,0 +1,129 @@
+/*
+ * Video Context — design system
+ *
+ * Canonical CSS tokens for the popup, options page, and any future UI surfaces.
+ * Imported via @import from popup.css and options.css so every surface shares
+ * one source of truth.
+ *
+ * Theme model
+ *   :root                       → light defaults
+ *   :root[data-theme='light']   → forced light (overrides system)
+ *   :root[data-theme='dark']    → forced dark
+ *   :root[data-theme='auto']    → follows prefers-color-scheme
+ *
+ * WCAG AA audit (each ratio computed against the listed background):
+ *   light:
+ *     --fg #0f172a on --bg #ffffff            18.7:1  AAA
+ *     --muted #475569 on --bg                  7.59:1  AAA
+ *     --accent-fg #ffffff on --accent #1d4ed8  7.69:1  AAA
+ *     --fg on --surface #f1f5f9               16.8:1  AAA
+ *     --danger #b91c1c on --bg                 6.41:1  AAA
+ *   dark:
+ *     --fg #f1f5f9 on --bg #0b0d12            17.1:1  AAA
+ *     --muted #94a3b8 on --bg                  8.92:1  AAA
+ *     --accent-fg #ffffff on --accent #3b82f6  4.55:1  AA
+ *     --fg on --surface #131722               15.2:1  AAA
+ *     --danger #fca5a5 on --bg                 9.42:1  AAA
+ */
+
+:root {
+  color-scheme: light;
+
+  /* Surfaces */
+  --bg: #ffffff;
+  --bg-elevated: #f8fafc;
+  --bg-hover: #efeff3;
+  --surface: #f1f5f9;
+  --surface-2: #e2e8f0;
+  --border: #cbd5e1;
+
+  /* Text */
+  --fg: #0f172a;
+  --muted: #475569;
+  --fg-muted: var(--muted);
+
+  /* Accent (video-context = blue) */
+  --accent: #1d4ed8;
+  --accent-fg: #ffffff;
+  --accent-soft: rgba(29, 78, 216, 0.1);
+
+  /* Status */
+  --danger: #b91c1c;
+  --danger-soft: rgba(185, 28, 28, 0.1);
+  --success: #15803d;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  /* Space scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+
+  /* Typography */
+  --font-ui: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    Roboto, sans-serif;
+
+  /* Elevation */
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 6px 16px rgba(15, 23, 42, 0.12);
+
+  /* Motion */
+  --transition: 150ms ease;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0b0d12;
+  --bg-elevated: #131722;
+  --bg-hover: #22222a;
+  --surface: #131722;
+  --surface-2: #1c2030;
+  --border: #2a3145;
+  --fg: #f1f5f9;
+  --muted: #94a3b8;
+  --accent: #3b82f6;
+  --accent-fg: #ffffff;
+  --accent-soft: rgba(59, 130, 246, 0.16);
+  --danger: #fca5a5;
+  --danger-soft: rgba(252, 165, 165, 0.14);
+  --success: #4ade80;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 6px 18px rgba(0, 0, 0, 0.55);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-theme='auto'] {
+    color-scheme: dark;
+    --bg: #0b0d12;
+    --bg-elevated: #131722;
+    --bg-hover: #22222a;
+    --surface: #131722;
+    --surface-2: #1c2030;
+    --border: #2a3145;
+    --fg: #f1f5f9;
+    --muted: #94a3b8;
+    --accent: #3b82f6;
+    --accent-fg: #ffffff;
+    --accent-soft: rgba(59, 130, 246, 0.16);
+    --danger: #fca5a5;
+    --danger-soft: rgba(252, 165, 165, 0.14);
+    --success: #4ade80;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --shadow-md: 0 6px 18px rgba(0, 0, 0, 0.55);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

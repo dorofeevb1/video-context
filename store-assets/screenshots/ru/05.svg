@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e3a8a"/>
+      <stop offset="1" stop-color="#0b0d12"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d4ed8"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.1" cy="0.1" r="0.7">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="22" stdDeviation="30" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="800" fill="url(#bg)"/>
+  <rect width="1280" height="800" fill="url(#glow)"/>
+  <text x="90" y="270" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#60a5fa" letter-spacing="2">ПРИВАТНОСТЬ</text>
+<text x="90" y="320" font-family="DejaVu Sans" font-size="46" font-weight="700" fill="#f8fafc">Сначала приватность.</text>
+<text x="90" y="372" font-family="DejaVu Sans" font-size="46" font-weight="700" fill="#f8fafc">BYOK. Opt-out.</text>
+<text x="90" y="470" font-family="DejaVu Sans" font-size="20" font-weight="500" fill="#cbd5e1">Ваш ИИ-ключ остаётся локально. Телеметрия</text>
+<text x="90" y="499" font-family="DejaVu Sans" font-size="20" font-weight="500" fill="#cbd5e1">выключена по умолчанию. Фильтр по видео.</text>
+  
+  <g transform="translate(830 100)" filter="url(#shadow)">
+    <rect x="0" y="0" width="360" height="600" rx="18" fill="#0b0d12"/>
+    <!-- header -->
+    <line x1="0" y1="56" x2="360" y2="56" stroke="#2a3145" stroke-width="1"/>
+    <rect x="16" y="16" width="24" height="24" rx="6" fill="url(#brand)"/>
+    <polygon points="26,22 26,34 36,28" fill="#ffffff"/>
+    <text x="48" y="33" font-family="DejaVu Sans" font-size="14" font-weight="600" fill="#f1f5f9">Video Context</text>
+    <rect x="200" y="14" width="100" height="28" rx="6" fill="#3b82f6"/>
+    <text x="250" y="32" text-anchor="middle" font-family="DejaVu Sans" font-size="12" font-weight="600" fill="#ffffff">Найти контекст</text>
+    <circle cx="324" cy="28" r="5" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+
+    <rect x="16" y="72" width="328" height="68" rx="10" fill="#131722" stroke="#2a3145" stroke-width="1"/><text x="28" y="92" font-family="DejaVu Sans" font-size="13" font-weight="600" fill="#f1f5f9">Как чёрные дыры искривляют</text>
+<text x="28" y="109" font-family="DejaVu Sans" font-size="13" font-weight="600" fill="#f1f5f9">пространство</text><text x="28" y="128" font-family="DejaVu Sans" font-size="11" fill="#94a3b8">ID: dQw4w9WgXcQ</text><text x="16" y="164" font-family="DejaVu Sans" font-size="11" font-weight="600" fill="#94a3b8" letter-spacing="0.6">РЕЗЮМЕ</text>
+<rect x="300" y="150" width="44" height="18" rx="9" fill="#1f2a44"/>
+<text x="322" y="163" text-anchor="middle" font-family="DejaVu Sans" font-size="10" font-weight="600" fill="#3b82f6">AI</text>
+<text x="16" y="184" font-family="DejaVu Sans" font-size="13" font-weight="500" fill="#f1f5f9">О чём ролик: краткое резюме из субтитров.</text>
+<text x="16" y="202" font-family="DejaVu Sans" font-size="13" font-weight="500" fill="#f1f5f9">Источники подобраны автоматически.</text>
+<text x="16" y="252" font-family="DejaVu Sans" font-size="11" font-weight="600" fill="#94a3b8" letter-spacing="0.6">ТЕМЫ</text>
+<rect x="16" y="262" width="93" height="22" rx="11" fill="#131722" stroke="#2a3145" stroke-width="1"/><text x="62.5" y="277" text-anchor="middle" font-family="DejaVu Sans" font-size="11" font-weight="500" fill="#f1f5f9">Астрофизика</text>
+<rect x="113" y="262" width="93" height="22" rx="11" fill="#131722" stroke="#2a3145" stroke-width="1"/><text x="159.5" y="277" text-anchor="middle" font-family="DejaVu Sans" font-size="11" font-weight="500" fill="#f1f5f9">Чёрные дыры</text>
+<rect x="210" y="262" width="72" height="22" rx="11" fill="#131722" stroke="#2a3145" stroke-width="1"/><text x="246.0" y="277" text-anchor="middle" font-family="DejaVu Sans" font-size="11" font-weight="500" fill="#f1f5f9">Горизонт</text>
+<text x="16" y="304" font-family="DejaVu Sans" font-size="11" font-weight="600" fill="#94a3b8" letter-spacing="0.6">ИСТОЧНИКИ (8)</text>
+<rect x="16" y="314" width="40" height="22" rx="11" fill="#131722" stroke="#2a3145" stroke-width="1"/><text x="36.0" y="329" text-anchor="middle" font-family="DejaVu Sans" font-size="11" font-weight="500" fill="#f1f5f9">Все</text>
+<rect x="60" y="314" width="79" height="22" rx="11" fill="#131722" stroke="#2a3145" stroke-width="1"/><text x="99.5" y="329" text-anchor="middle" font-family="DejaVu Sans" font-size="11" font-weight="500" fill="#f1f5f9">Wikipedia</text>
+<rect x="143" y="314" width="65" height="22" rx="11" fill="#3b82f6" stroke="#3b82f6" stroke-width="1"/><text x="175.5" y="329" text-anchor="middle" font-family="DejaVu Sans" font-size="11" font-weight="500" fill="#ffffff">Scholar</text>
+<rect x="212" y="314" width="72" height="22" rx="11" fill="#131722" stroke="#2a3145" stroke-width="1"/><text x="248.0" y="329" text-anchor="middle" font-family="DejaVu Sans" font-size="11" font-weight="500" fill="#f1f5f9">OpenAlex</text>
+<rect x="16" y="346" width="328" height="86" rx="10" fill="#131722" stroke="#2a3145" stroke-width="1"/>
+<rect x="28" y="358" width="12" height="12" rx="3" fill="#1c2030"/>
+<text x="46" y="368" font-family="DejaVu Sans" font-size="11" fill="#94a3b8">en.wikipedia.org · Wikipedia</text>
+<text x="28" y="388" font-family="DejaVu Sans" font-size="13" font-weight="600" fill="#3b82f6">Горизонт событий — Wikipedia</text>
+<text x="28" y="406" font-family="DejaVu Sans" font-size="12" fill="#f1f5f9">В ОТО горизонт событий — граница, за которой</text>
+<text x="28" y="422" font-family="DejaVu Sans" font-size="12" fill="#f1f5f9">события не влияют на наблюдателя.</text>
+<rect x="16" y="442" width="328" height="86" rx="10" fill="#131722" stroke="#2a3145" stroke-width="1"/>
+<rect x="28" y="454" width="12" height="12" rx="3" fill="#1c2030"/>
+<text x="46" y="464" font-family="DejaVu Sans" font-size="11" fill="#94a3b8">openalex.org · OpenAlex</text>
+<text x="28" y="484" font-family="DejaVu Sans" font-size="13" font-weight="600" fill="#3b82f6">Обзор: спектроскопия чёрных дыр</text>
+<text x="28" y="502" font-family="DejaVu Sans" font-size="12" fill="#f1f5f9">Квазинормальные моды несут информацию о</text>
+<text x="28" y="518" font-family="DejaVu Sans" font-size="12" fill="#f1f5f9">геометрии пространства-времени у горизонта.</text>
+
+    <!-- footer -->
+    <line x1="0" y1="556" x2="360" y2="556" stroke="#2a3145" stroke-width="1"/>
+    <text x="16" y="578" font-family="DejaVu Sans" font-size="11" font-weight="500" fill="#94a3b8">Копировать MD</text>
+    <text x="120" y="578" font-family="DejaVu Sans" font-size="11" font-weight="500" fill="#94a3b8">Обновить</text>
+    <text x="344" y="578" text-anchor="end" font-family="DejaVu Sans" font-size="11" font-weight="500" fill="#94a3b8">Настройки</text>
+  </g>
+
+</svg>

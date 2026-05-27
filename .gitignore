@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+extension/dist/
+extension/dist-firefox/
+extension/coverage/
+
+# Test cache
+.vitest-cache/
+test-results/
+playwright-report/
+.playwright/
+
+# OS / editor
+.DS_Store
+*.log
+.env
+.env.local
+.env.*.local
+.idea/
+.vscode/
+*.swp
+
+# Build artifacts
+*.zip
+**/*.zip
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Internal-only docs — do not publish
+MONETIZATION.md
+PRICING.md
+LAUNCH.md
+SECURITY.md
+marketing/MONETIZATION.md
+docs/SENIOR_PROMPT.md
+docs/REMAINING.md

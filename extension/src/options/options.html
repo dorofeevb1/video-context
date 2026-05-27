@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="auto">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="optPageTitle">Settings</title>
+    <link rel="stylesheet" href="./options.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="page-header">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div>
+            <h1 data-i18n="optHeading">Video Context — settings</h1>
+            <p class="subtitle" data-i18n="extDesc"></p>
+          </div>
+        </div>
+      </header>
+
+      <form id="form" novalidate>
+        <section class="card">
+          <h2 data-i18n="optSectionAppearance">Appearance</h2>
+          <div class="field">
+            <label class="field-label" for="theme" data-i18n="optTheme">Theme</label>
+            <select id="theme" name="theme">
+              <option value="auto" data-i18n="optThemeAuto">Auto</option>
+              <option value="light" data-i18n="optThemeLight">Light</option>
+              <option value="dark" data-i18n="optThemeDark">Dark</option>
+            </select>
+            <span class="save-indicator" data-for="theme" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span data-i18n="optFieldSaved">Saved</span>
+            </span>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2 data-i18n="optSectionGeneral">General</h2>
+
+          <div class="field">
+            <label class="field-label" for="uiLang" data-i18n="optUiLang">UI language</label>
+            <select id="uiLang" name="uiLang">
+              <option value="ru" data-i18n="optLangRu">Russian</option>
+              <option value="en" data-i18n="optLangEn">English</option>
+            </select>
+            <span class="save-indicator" data-for="uiLang" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span data-i18n="optFieldSaved">Saved</span>
+            </span>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="searchLang" data-i18n="optSearchLang">Captions/search language</label>
+            <select id="searchLang" name="searchLang">
+              <option value="auto" data-i18n="optLangAuto">Auto</option>
+              <option value="ru">ru</option>
+              <option value="en">en</option>
+            </select>
+            <span class="save-indicator" data-for="searchLang" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span data-i18n="optFieldSaved">Saved</span>
+            </span>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="transcriptCharLimit" data-i18n="optTranscriptLimit">Transcript character limit</label>
+            <input id="transcriptCharLimit" type="number" name="transcriptCharLimit" min="2000" max="50000" />
+            <span class="save-indicator" data-for="transcriptCharLimit" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span data-i18n="optFieldSaved">Saved</span>
+            </span>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="maxSources" data-i18n="optMaxSources">Maximum cards in popup</label>
+            <input id="maxSources" type="number" name="maxSources" min="10" max="50" />
+            <span class="save-indicator" data-for="maxSources" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span data-i18n="optFieldSaved">Saved</span>
+            </span>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2 data-i18n="optSectionSources">Sources</h2>
+          <p class="field-help" data-i18n="optSourcesHint"></p>
+
+          <label class="check">
+            <input type="checkbox" name="enableWikipedia" />
+            <span data-i18n="sourceWikipedia">Wikipedia</span>
+          </label>
+          <p class="provider-desc" data-i18n="optDescWikipedia"></p>
+
+          <label class="check">
+            <input type="checkbox" name="enableWikidata" />
+            <span data-i18n="sourceWikidata">Wikidata</span>
+          </label>
+          <p class="provider-desc" data-i18n="optDescWikidata"></p>
+
+          <label class="check">
+            <input type="checkbox" name="enableDuckDuckGo" />
+            <span data-i18n="sourceDuckDuckGo">DuckDuckGo</span>
+          </label>
+          <p class="provider-desc" data-i18n="optDescDuckDuckGo"></p>
+
+          <label class="check">
+            <input type="checkbox" name="enableInternetArchive" />
+            <span data-i18n="sourceArchive">Internet Archive</span>
+          </label>
+          <p class="provider-desc" data-i18n="optDescArchive"></p>
+
+          <label class="check">
+            <input type="checkbox" name="enableOpenAlex" />
+            <span data-i18n="sourceOpenAlex">OpenAlex</span>
+          </label>
+          <p class="provider-desc" data-i18n="optDescOpenAlex"></p>
+
+          <label class="check">
+            <input type="checkbox" name="enableSemanticScholar" />
+            <span data-i18n="sourceScholar">Semantic Scholar</span>
+          </label>
+          <p class="provider-desc" data-i18n="optDescScholar"></p>
+
+          <label class="check">
+            <input type="checkbox" name="enableWeb" />
+            <span data-i18n="optGoogleCseLabel">Google Custom Search</span>
+          </label>
+          <div class="field">
+            <label class="field-label" for="googleCseKey" data-i18n="optGoogleCseApiKey">Google CSE API key</label>
+            <input id="googleCseKey" type="password" name="googleCseKey" autocomplete="off" />
+            <span class="save-indicator" data-for="googleCseKey" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span data-i18n="optFieldSaved">Saved</span>
+            </span>
+          </div>
+          <div class="field">
+            <label class="field-label" for="googleCseCx" data-i18n="optGoogleCseCx">Google CSE CX</label>
+            <input id="googleCseCx" type="text" name="googleCseCx" />
+            <span class="save-indicator" data-for="googleCseCx" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span data-i18n="optFieldSaved">Saved</span>
+            </span>
+          </div>
+
+          <label class="check">
+            <input type="checkbox" name="enableSerpApi" />
+            <span data-i18n="sourceSerpApi">SerpAPI</span>
+          </label>
+          <div class="field">
+            <label class="field-label" for="serpApiKey" data-i18n="optSerpApiKey">SerpAPI key</label>
+            <input id="serpApiKey" type="password" name="serpApiKey" autocomplete="off" />
+            <span class="save-indicator" data-for="serpApiKey" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span data-i18n="optFieldSaved">Saved</span>
+            </span>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2 data-i18n="optSectionRank">Ranking</h2>
+          <label class="check">
+            <input type="checkbox" name="encyclopediaOnly" />
+            <span data-i18n="optEncyclopediaOnly">Boost encyclopedic sources</span>
+          </label>
+          <div class="field">
+            <label class="field-label" for="domainWhitelist" data-i18n="optDomainWhitelist">Domain whitelist</label>
+            <input id="domainWhitelist" type="text" name="domainWhitelist" data-i18n-placeholder="optDomainWhitelistPh" />
+            <span class="save-indicator" data-for="domainWhitelist" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span data-i18n="optFieldSaved">Saved</span>
+            </span>
+          </div>
+          <div class="field">
+            <label class="field-label" for="domainBlacklist" data-i18n="optDomainBlacklist">Domain blacklist</label>
+            <input id="domainBlacklist" type="text" name="domainBlacklist" />
+            <span class="save-indicator" data-for="domainBlacklist" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span data-i18n="optFieldSaved">Saved</span>
+            </span>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2 data-i18n="optSectionLlm">AI analysis (optional)</h2>
+          <p class="field-help" data-i18n="optLlmHint"></p>
+
+          <div class="field">
+            <label class="field-label" for="openaiBaseUrl" data-i18n="optOpenaiBaseUrl">API base URL</label>
+            <input id="openaiBaseUrl" type="url" name="openaiBaseUrl" data-i18n-placeholder="optOpenaiBaseUrlPh" autocomplete="off" />
+            <span class="save-indicator" data-for="openaiBaseUrl" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span data-i18n="optFieldSaved">Saved</span>
+            </span>
+          </div>
+          <div class="field">
+            <label class="field-label" for="openaiApiKey" data-i18n="optOpenaiApiKey">API key</label>
+            <input id="openaiApiKey" type="password" name="openaiApiKey" autocomplete="off" />
+            <span class="save-indicator" data-for="openaiApiKey" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span data-i18n="optFieldSaved">Saved</span>
+            </span>
+          </div>
+          <div class="field">
+            <label class="field-label" for="openaiModel" data-i18n="optOpenaiModel">Model</label>
+            <input id="openaiModel" type="text" name="openaiModel" data-i18n-placeholder="optOpenaiModelPh" autocomplete="off" />
+            <span class="save-indicator" data-for="openaiModel" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span data-i18n="optFieldSaved">Saved</span>
+            </span>
+          </div>
+        </section>
+      </form>
+
+      <div id="monetization-host"></div>
+    </div>
+
+    <div id="toast-host" class="toast-host" aria-live="polite"></div>
+
+    <script type="module" src="./options.ts"></script>
+  </body>
+</html>

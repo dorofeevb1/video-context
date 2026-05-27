@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="auto">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="welcomeTitle">Video Context</title>
+    <link rel="stylesheet" href="./welcome.css" />
+  </head>
+  <body>
+    <main class="welcome">
+      <header class="welcome-header">
+        <img
+          class="welcome-logo"
+          src="../../../icons/icon-128.png"
+          alt=""
+          aria-hidden="true"
+          width="64"
+          height="64"
+        />
+        <h1 class="welcome-title" data-i18n="welcomeTitle">Video Context</h1>
+        <p class="welcome-tagline" data-i18n="extDesc">
+          YouTube video summary and related articles from captions
+        </p>
+      </header>
+
+      <ol class="welcome-steps">
+        <li class="welcome-step">
+          <span class="welcome-step-num" aria-hidden="true">1</span>
+          <div class="welcome-step-body">
+            <h2 class="welcome-step-title" data-i18n="welcomeStep1Title">
+              What it does
+            </h2>
+            <p class="welcome-step-text" data-i18n="welcomeStep1">
+              Reads the open YouTube video's captions and pulls related
+              sources from Wikipedia, Wikidata, DuckDuckGo and more.
+            </p>
+          </div>
+        </li>
+        <li class="welcome-step">
+          <span class="welcome-step-num" aria-hidden="true">2</span>
+          <div class="welcome-step-body">
+            <h2 class="welcome-step-title" data-i18n="welcomeStep2Title">
+              How to use it
+            </h2>
+            <p class="welcome-step-text" data-i18n="welcomeStep2">
+              Open any YouTube video, click the extension icon and press
+              "Find context". Filter, copy as markdown, or open the original
+              source.
+            </p>
+          </div>
+        </li>
+        <li class="welcome-step">
+          <span class="welcome-step-num" aria-hidden="true">3</span>
+          <div class="welcome-step-body">
+            <h2 class="welcome-step-title" data-i18n="welcomeStep3Title">
+              Settings &amp; privacy
+            </h2>
+            <p class="welcome-step-text" data-i18n="welcomeStep3">
+              All settings live in the gear icon: theme, source providers,
+              optional API keys. Nothing leaves your browser unless you
+              click "Find context".
+            </p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="welcome-actions">
+        <button
+          type="button"
+          id="welcome-try"
+          class="btn btn-primary"
+          data-i18n="welcomeCTA"
+        >
+          Try it on YouTube
+        </button>
+        <button
+          type="button"
+          id="welcome-settings"
+          class="btn btn-ghost"
+          data-i18n="welcomeSettings"
+        >
+          Open settings
+        </button>
+      </div>
+
+      <footer class="welcome-footer">
+        <p class="welcome-footnote">
+          <span data-i18n="welcomeSupport">Questions or feedback?</span>
+          <a href="mailto:dorofeevb1@gmail.com">dorofeevb1@gmail.com</a>
+        </p>
+      </footer>
+    </main>
+
+    <script type="module" src="./welcome.ts"></script>
+  </body>
+</html>
