@@ -10,7 +10,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.6-3178C6?style=flat-square&logo=typescript&logoColor=white)](extension/)
 [![License MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](docs/TERMS.md)
 [![Version](https://img.shields.io/badge/version-1.0.0-ff0033?style=flat-square)](CHANGELOG.md)
-[![CI](https://img.shields.io/badge/CI-pending-lightgrey?style=flat-square)](.github/workflows/ci.yml)
+[![CI](https://github.com/dorofeevb1/video-context/actions/workflows/ci.yml/badge.svg)](https://github.com/dorofeevb1/video-context/actions/workflows/ci.yml)
 
 [Установка](#быстрый-старт) · [Возможности](#возможности) · [Документация](#документация) · [Поддержка](#поддержка) · [English](README.en.md)
 
